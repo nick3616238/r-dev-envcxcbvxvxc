@@ -1,0 +1,14 @@
+Package: mlba
+Version: 1.0.0
+Date: 2026-05-06
+Title: Machine Learning for Business Analytics - Dataset Package
+Authors@R: c(
+    person("Course", "Materials", role = c("aut", "cre"),
+           email = "admin@course.edu")
+  )
+Description: A minimal package providing datasets for MS3313 Final Exam.
+    This is a local reconstruction of the mlba package datasets that are
+    no longer available on CRAN.
+License: CC0
+Encoding: UTF-8
+LazyData: true
