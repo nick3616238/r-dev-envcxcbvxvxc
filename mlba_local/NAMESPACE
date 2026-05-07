@@ -1,0 +1,11 @@
+# Namespace file for mlba package
+# This is a minimal mlba reconstruction
+# Datasets are made available as package exports so `mlba::Airfares`
+# and similar dataset references resolve correctly.
+export(Airfares)
+export(FlightDelays)
+export(Universities)
+export(Tayko)
+export(CharlesBookClub)
+export(EastWestAirlinesCluster)
+export(Banks)
